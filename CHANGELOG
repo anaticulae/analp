@@ -1,6 +1,14 @@
 # CHANGELOG
 
 
+## v1.1.2 (2026-12-17)
+
+### Chores
+
+- **pyproject**: Release on every commit
+  ([`b83acb5`](https://github.com/anaticulae/analp/commit/b83acb56a2cab28feedb03604ed3ef7a3715327e))
+
+
 ## v1.1.1 (2026-12-17)
 
 ### Bug Fixes
