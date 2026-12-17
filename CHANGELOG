@@ -1,6 +1,25 @@
 # CHANGELOG
 
 
+## v1.1.1 (2026-12-17)
+
+### Bug Fixes
+
+- **lazy**: Do not download, use ltk_data
+  ([`7b42332`](https://github.com/anaticulae/analp/commit/7b4233232a6e45833b87cf14dd0ba234f25fd8c6))
+
+### Chores
+
+- **docker**: Upgrade docker base images
+  ([`648ce4f`](https://github.com/anaticulae/analp/commit/648ce4f919a4d14f95ce64220b37fa0b8007cc88))
+
+- **make**: Adjust workspace
+  ([`76cc0dd`](https://github.com/anaticulae/analp/commit/76cc0ddcbd8f7172129c79341e25317bf6826e42))
+
+- **requirements**: Upgrade pyproject.toml
+  ([`6f75e46`](https://github.com/anaticulae/analp/commit/6f75e46f3e6f3354c688d0742893500e8ef174ff))
+
+
 ## v1.1.0 (2026-10-05)
 
 ### Bug Fixes
