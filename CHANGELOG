@@ -1,6 +1,17 @@
 # CHANGELOG
 
 
+## v1.1.3 (2026-12-29)
+
+### Chores
+
+- **docker**: Upgrade docker base images
+  ([`96a1663`](https://github.com/anaticulae/analp/commit/96a16631a789f31de0763380c3f0fa3e5d9eef20))
+
+- **pyproject**: Enable germania
+  ([`a9354a4`](https://github.com/anaticulae/analp/commit/a9354a4a1a936eff97c45d3dea66bf9ffcf2f0b0))
+
+
 ## v1.1.2 (2026-12-17)
 
 ### Chores
