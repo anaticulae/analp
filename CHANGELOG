@@ -1,6 +1,14 @@
 # CHANGELOG
 
 
+## v1.1.5 (2026-12-29)
+
+### Chores
+
+- **github**: Do not release twice
+  ([`db222ec`](https://github.com/anaticulae/analp/commit/db222ec7c57983794ce897054d58bf2e04d760c2))
+
+
 ## v1.1.4 (2026-12-29)
 
 ### Chores
