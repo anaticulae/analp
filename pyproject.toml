@@ -14,10 +14,11 @@ authors = [
     { name = "Helmut Konrad Schewe", email = "helmutus@outlook.com" },
 ]
 dependencies = [
-    "utilo>=2.113.0,<3.0.0",
+    "germania>=1.35.5,<2.0.0",
     "konradus>=1.0.1,<3.0.0",
-    "nltk>=3.10.4,<4.0.0",
     "ltk-data>=1.5.0,<2.0.0",
+    "nltk>=3.10.4,<4.0.0",
+    "utilo>=2.113.0,<3.0.0",
 ]
 keywords = []
 classifiers = [

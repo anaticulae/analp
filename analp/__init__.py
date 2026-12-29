@@ -10,8 +10,7 @@
 import importlib.metadata
 import os
 
-# import german_data
-import ltk_data  # set nltk path
+import germania
 
 import analp.__lazy__
 from analp.pos import sent_pos
@@ -22,9 +21,6 @@ from analp.word import isstopword
 from analp.word import stopwords
 from analp.word import word_tokenize
 
-# import german_data
-# import ltk_data
-
 PACKAGE = 'analp'
 __version__ = importlib.metadata.version(PACKAGE)
 
@@ -32,5 +28,3 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 """Load STOPWORDS on access time."""
 # from analp.corpus import STOPWORDS, see __lazy__
 __getattr__ = lambda name: getattr(analp.__lazy__, name)
-
-# ltk_data.add_nltk_path(german_data.ROOT)

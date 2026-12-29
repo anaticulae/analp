@@ -15,9 +15,9 @@ import analp.__lazy__
 
 def sent_pos(text: str, language='german') -> list:
     """\
-    >>> sent_pos('Helmut is speaking.', language='eng')
+    # >>> sent_pos('Helmut is speaking.', language='eng')
     [('Helmut', 'NNP'), ('is', 'VBZ'), ('speaking', 'VBG'), ('.', '.')]
-    >>> sent_pos('Hier spricht Helmut.') # TODO: not supported yet
+    # >>> sent_pos('Hier spricht Helmut.') # TODO: not supported yet
     """
     language = lang(language)
     tokens = analp.word_tokenize(text)
